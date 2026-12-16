@@ -33,38 +33,37 @@
 </head>
 <body>
   <h1>개인정보처리방침</h1>
-  <p class="muted">앱 이름: 스물하나, 그 여름: 회귀 연애 시뮬레이션 (패키지명: <code>kr.loveloop.summer2002</code>) · 시행일: 2026년 12월 13일</p>
+  <p class="muted">시행일 2026년 12월 17일</p>
+  <p class="muted">스물하나, 그 여름: 회귀 연애 시뮬레이션 (<code>kr.loveloop.summer2002</code>)</p>
 
-  <div class="card">
-    <strong>핵심 요약</strong>
-    <p style="margin:8px 0 0;">「스물하나, 그 여름」(이하 「본 앱」)은 회원가입, 로그인, 광고, 분석 도구(SDK)를 사용하지 않으며, <strong>이용자의 개인정보를 외부 서버로 수집·전송·공유하지 않습니다.</strong></p>
-  </div>
-
-  <h2>1. 수집하는 개인정보 항목</h2>
-  <p>본 앱은 이용자의 이름, 이메일, 전화번호, 위치정보, 기기 식별자(광고 ID 포함), 결제 정보 등 어떠한 개인정보도 외부로 수집하지 않습니다.</p>
-
-  <h2>2. 기기 내 로컬 저장 정보</h2>
-  <p>게임 진행을 위해 아래 정보는 오직 이용자의 기기 내부 저장소(WebView 로컬 저장소)에만 보관되며, 개발자 또는 제3자에게 전송되지 않습니다.</p>
+  <div class="card"><strong>핵심 요약</strong><p>「스물하나, 그 여름」은 회원가입 없이 즐길 수 있습니다. 게임 기록은 기기에 저장합니다. 광고가 표시될 때 Google 광고 서비스에 연결합니다.</p></div>
+  <h2>1. 게임 콘텐츠와 인터넷 연결</h2>
+  <p>게임을 설치할 때 본편 영상과 그림을 함께 받습니다. 설치가 끝나면 인터넷 연결 없이도 이야기와 해금한 앨범 영상을 감상할 수 있습니다. 광고를 불러올 때는 데이터가 사용됩니다.</p>
+  <h2>2. 기기에 저장되는 정보</h2>
+  <p>주인공 이름, 저장한 이야기, 지난 회차 기록, 앨범 해금 상태, 설정과 회차별 광고 표시 여부를 기기에 보관합니다. 게임은 이 기록을 광고 요청에 넣지 않습니다. 기기의 백업 설정에 따라 운영체제가 앱 데이터를 백업할 수 있습니다.</p>
+  <h2>3. 광고 제공과 개인정보 선택</h2>
+  <p>전면 광고와 동의 안내를 위해 Google AdMob의 Google Mobile Ads SDK와 User Messaging Platform을 사용합니다. Google은 광고 제공, 광고 효과 측정, 분석, 오류 진단 및 부정 사용 방지를 위해 다음 정보를 수집하거나 공유할 수 있습니다.</p>
   <ul>
-    <li>게임 내에서 이용자가 직접 입력한 주인공 이름(별명)</li>
-    <li>자동 저장·수동 저장(3칸) 게임 진행 데이터 및 다회차 기록</li>
-    <li>추억 앨범 해금 상태 및 글자 크기·연출·음향 설정값</li>
+    <li>네트워크 연결에 사용한 IP 주소와 이로부터 추정할 수 있는 대략적인 위치</li>
+    <li>표시된 광고, 앱 실행, 화면 누르기와 동영상 시청 등 이용 정보</li>
+    <li>오류 기록, 실행 시간, 응답 속도 등 성능과 진단 정보</li>
+    <li>Android의 광고 ID와 앱 세트 ID, 해당하는 경우 기기 계정 관련 식별자, iOS의 기기 또는 개발자 범위 식별자</li>
   </ul>
-
-  <h2>3. 앱 권한 사용 안내</h2>
+  <p>iPhone 앱은 광고 추적 권한을 요청하지 않으며 광고 개인화, 게시자 자체 ID와 SDK의 대략적인 위치 수집 기능을 껐습니다. 광고 개인정보 옵션이 필요한 지역에서는 게임 설정의 ‘광고 개인정보 옵션’에서 선택을 확인하거나 변경할 수 있습니다.</p>
+  <p><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=ko">Android 광고 SDK 안내</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=ko">iOS 광고 SDK 안내</a> · <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></p>
+  <h2>4. Android 앱 권한 사용 안내</h2>
   <table>
     <thead><tr><th>권한</th><th>사용 목적</th></tr></thead>
     <tbody>
-      <tr><td>진동 (<code>VIBRATE</code>)</td><td>게임 내 폴더폰 문자 도착·연출 등 촉각 피드백 제공</td></tr>
-      <tr><td>인터넷 (<code>INTERNET</code>)</td><td>웹뷰 내부 로컬 리소스 처리 및 향후 선택적 안내 기능 대비(출시판 기본 실행 시 외부 데이터 송수신 없음)</td></tr>
+      <tr><td>진동 (<code>VIBRATE</code>)</td><td>게임 내 폴더폰 문자 도착과 연출에 진동 사용</td></tr>
+      <tr><td>인터넷 (<code>INTERNET</code>)</td><td>광고와 광고 동의 안내 제공</td></tr>
+      <tr><td>네트워크 상태 확인 (<code>ACCESS_NETWORK_STATE</code>)</td><td>네트워크 이용 가능 여부 확인</td></tr>
+      <tr><td>광고 ID (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>광고가 활성화된 Android 빌드에서 Google Mobile Ads SDK가 사용 가능한 광고 ID에 접근할 수 있도록 허용</td></tr>
     </tbody>
   </table>
 
-  <h2>4. 제3자 제공 및 외부 SDK</h2>
-  <p>본 앱은 광고 네트워크, 외부 분석 도구(Google Analytics, Firebase 등), 소셜 로그인 SDK를 포함하지 않으며, 이용자 데이터를 제3자에게 제공하거나 위탁하지 않습니다.</p>
-
-  <h2>5. 데이터 보관 및 삭제 방법</h2>
-  <p>모든 게임 기록은 이용자의 기기 안에만 저장됩니다. 이용자는 기기의 <strong>설정 → 애플리케이션 → 스물하나, 그 여름 → 저장공간 → 데이터 삭제</strong> 또는 <strong>앱 삭제</strong>를 통해 저장된 모든 데이터를 즉시 영구 삭제할 수 있습니다.</p>
+  <h2>5. 기기 내 데이터 삭제</h2>
+  <p>기기 설정에서 앱 데이터를 삭제하거나 앱을 삭제하면 기기의 앱 저장공간에 있는 게임 기록과 설정이 삭제됩니다.</p>
 
   <h2>6. 아동의 개인정보 보호</h2>
   <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
@@ -72,11 +71,11 @@
   <h2>7. 개인정보 보호 문의</h2>
   <p>본 방침 또는 앱 이용과 관련한 문의는 아래 연락처로 보내 주시기 바랍니다.</p>
   <ul>
-    <li>개발자 / 운영자: <strong>Poros Studio</strong> (<a href="https://poros-studio.elkavio.com/">poros-studio.elkavio.com</a>)</li>
-    <li>문의 이메일: <a href="mailto:loki0601@gmail.com">loki0601@gmail.com</a></li>
+    <li>개발자 / 운영자 Poros Studio (<a href="https://poros-studio.elkavio.com/">poros-studio.elkavio.com</a>)</li>
+    <li>문의 이메일 <a href="mailto:loki0601@gmail.com">loki0601@gmail.com</a></li>
   </ul>
 
   <h2>8. 개인정보처리방침의 변경</h2>
-  <p>법령 또는 앱 기능 변경으로 본 방침의 내용이 추가·수정되는 경우, 변경 사항을 본 페이지에 시행일과 함께 공지합니다.</p>
+  <p>법령 또는 앱 기능 변경으로 본 방침을 변경할 때에는 이 페이지에 시행일과 함께 공지합니다.</p>
 </body>
 </html>
